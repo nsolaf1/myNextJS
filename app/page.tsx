@@ -1,11 +1,11 @@
+import Header from "./componenets/Header";
+import Navbar from "./componenets/Navbar";
+
 export default function Home() {
   return (
     <div>
-      <h1>Hello from page </h1>
-      <h1>Hello from page </h1>
-      <h1>Hello from page </h1>
-      <h1>Hello from page </h1>
-      <h1>Hello from page </h1>
+      <Header title="Welcome" />
+      <Navbar name="Aibek" age="88" />
     </div>
   );
 }
